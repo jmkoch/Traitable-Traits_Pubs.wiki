@@ -2,7 +2,7 @@ The following instructions are paraphrased from [this website](https://conda.io/
 
 Please read through this entire doc before setting up your virtual environment.
 # 
-**Setting it up**
+**How to set up a conda virtual environment**
 
 The basic terminal command to create a conda virtual environment with no included packages is:
 

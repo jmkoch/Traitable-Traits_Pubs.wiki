@@ -2,6 +2,7 @@ The following instructions are paraphrased from [this website].
 Please read through this entire doc before setting up your virtual environment.
 
 **Setting it up**
+
 The basic terminal command to create a conda virtual environment with no included packages is:
 $ conda create --name myvirtualenv 
 (Replace 'myvirtualenv' with your desired env name).
@@ -19,5 +20,6 @@ Verifying transaction: done
 Executing transaction: done   
 
 **Activation/Deactivation**
+
 $ conda activate myvirtualenvironment  #activates your env
 $ conda deactivate myvirtualenvironment #deactivates env

@@ -2,7 +2,7 @@ Welcome to the Traitable-Traits_Pubs wiki!
 
 Traitable-Traits_Pubs is an up-to-date, working version of **Traitable** with two separate apps: one for Trait/Taxonomic data, and one for Publication data.
 
-Users can upload data on traits and on publications either by using the 'import data' features (where they upload their own csv files to the Traitable database), or by using the 'add trait/add publication' features (where they manually fill in data fields line by line).
+Users can upload data on traits and on publications either by using the 'import data' features (where they upload .csv and .bib files), or by using the 'add trait/add publication' features (where they manually fill in data fields line by line).
 
 To get Traitable running locally, clone this repo & get it working on your local machine. Follow the instructions within this repo's wiki pages for how to set up a conda virtual environment, how to set up a django project, etc.
 

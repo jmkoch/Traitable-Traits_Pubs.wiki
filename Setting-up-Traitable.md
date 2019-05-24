@@ -7,7 +7,7 @@ Django should now be installed within your environment.
 Next, activate your virtual environment, and clone this repo. Then, follow the terminal commands below:
 
 ```
-$ cd Traitable-Traits_Pubs   # navigate to this repo's location on your local machine
+$ cd Traitable-Traits_Pubs   # navigate locally to this repo
 $ python manage.py makemigrations  
 $ python manage.py migrate
 $ python manage.py runserver  # django command to run Traitable locally

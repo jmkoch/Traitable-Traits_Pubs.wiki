@@ -23,7 +23,7 @@ To include packages in your virtual environment, it's easiest/best to do so in o
 (Note: you can also install additional packages within your virtual env after it's been created).
 
 When your environment has completed installing said packages, you should see in the terminal:
-```
+```Unix
 Preparing transaction: done
 Verifying transaction: done
 Executing transaction: done

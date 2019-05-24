@@ -6,7 +6,7 @@
 
 You will need to reset the database migrations if you encounter the following error:  'Django operational error: no such table'. 
 
-Additionally, [this helpful tutorial](https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html) describes more scenarios in which it might be necessary to reset migrations. 
+Additionally, [this tutorial](https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html) describes more scenarios in which it might be necessary to reset migrations. 
 
 **How to Reset Migrations?**
 

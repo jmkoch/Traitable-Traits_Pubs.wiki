@@ -6,14 +6,14 @@ traitable_Traits_Pubs
     -manage.py  # django-automated file; won't ever edit 
     -Traitable2   # subdir containing the project's settings
         -settings.py  # declares installed apps, allowed hosts, etc.
-        -urls.py  # specifies urls for Traitable
-        -wsgi.py  # django-automated file; won't ever edit
+        -urls.py  _# specifies urls for Traitable_
+        -wsgi.py  _# django-automated file; won't ever edit_
         -__init__.py  # django-automated file; won't ever edit
-    -**Traits**  # app containing code for Traits
-        -**__pycache__**  # automatically-created subdir; won't ever edit
-        -**migrations**  # subdir that temporarily hosts migration instances
+    -Traits  # app containing code for Traits
+        -__pycache__  # automatically-created subdir; won't ever edit
+        -migrations  # subdir that temporarily hosts migration instances
             -__pycache__  # automatically-created subdir; won't ever edit
-        -**templates**  # subdir that hosts code for front-end welcome page
+        -templates  # subdir that hosts code for front-end welcome page
             -Traits 
                 -welcome_page.html  # script that codes front-end welcome page
         -admin.py  # controls the Traits app's admin page

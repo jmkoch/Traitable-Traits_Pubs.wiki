@@ -6,7 +6,7 @@ The django admin includes autocomplete functionality, with its **autocomplete_fi
 
 Within Traits/admin.py, in the TraitAdmin class definition, the following line adds what we need:
 ```python
-'autocomplete_fields = ['pub_reference']
+autocomplete_fields = ['pub_reference']
 ```
 
 The django-autocomplete-light (aka 'dal') module is helpful for adding additional autocomplete functionality, if needed. Its official documentation is [here](https://django-autocomplete-light.readthedocs.io/en/master/tutorial.html).

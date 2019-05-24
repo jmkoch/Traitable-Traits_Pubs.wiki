@@ -1,6 +1,6 @@
 **Instructions for setting up Traitable**
 
-First, follow the instructions on this repo's [Conda Virtual Environments](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Conda-Virtual-Environments) wiki page to set up a conda virtual environment (alternately, you can use whatever virtual environment you prefer and install django within it.).
+First, follow [these instructions](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Conda-Virtual-Environments) to set up a conda virtual environment (alternately, you can use whatever virtual environment you prefer and install django within it).
 
 Django should now be installed within your environment. 
 

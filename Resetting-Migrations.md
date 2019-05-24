@@ -12,7 +12,7 @@ Additionally, [this tutorial](https://simpleisbetterthancomplex.com/tutorial/201
 
 1. Go through the 'migrations' folder within each app's folder (in Traitable there are two apps: Traits, and Publications) and remove everything **except** the __init__.py file.
 
-2. Delete the .db (database) file within the Traitable directory. Note that this will remove all existing data in the database. (If you need to save your data before deleting the .db, use the admin's 'export' features to download a .csv of the Publications and of the Traits.
+2. Delete the .db (database) file within the Traitable directory. Note that this will remove all existing data in the database. (If you need to save your data before deleting the .db, use the Traitable admin's 'export' features to download a hard copy of the stored Publication and Trait records).
 
 3. Run the following commands in your terminal:
 

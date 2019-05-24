@@ -1,5 +1,5 @@
 **Directory structure of Traitable ('traitable_Traits_Pubs')** 
-```
+```python
 traitable_Traits_Pubs
     -db.sqlite3  # database file
     -requirements.txt  # file specifying django version

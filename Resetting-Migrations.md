@@ -8,7 +8,7 @@ You will need to reset the database migrations if you encounter the following er
 
 Additionally, [this helpful tutorial](https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html) describes more scenarios in which it might be necessary to reset migrations. 
 
-** How to Reset Migrations? **
+**How to Reset Migrations?**
 
 1. Go through the 'migrations' folder within each app's folder (in Traitable there are two apps: Traits, and Publications) and remove everything **except** the __init__.py file.
 

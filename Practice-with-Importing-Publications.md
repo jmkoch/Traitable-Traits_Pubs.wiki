@@ -1,8 +1,8 @@
-#Sample Publication Data (.bib format)
+# Sample Publication Data (.bib format)
 Navigate to traitable_Traits_Pubs/input_data within this repository. 
 The file 'publications_example.bib' contains sample publication data to practice importing through Traitable.
 
-##Instructions for importing data
+## Instructions for importing data
 After setting up Traitable and running the server (directions for that [here](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Setting-up-Traitable)), navigate to the 'Publications' section, and click on the bolded sublink 'Publications'.
 
 This will direct you to a page where you can add data. You have two options for how to import data: 
@@ -15,3 +15,10 @@ Click the 'import bibtex' button, and paste the contents of the **publications_e
 Now you will be redirected to a page that says 'Successfully added __ publication(s)', followed by a list of the new publication records. 
 
 From this page, you can navigate back to the Homepage, back to the Publications app, or you can add more publication data.
+
+### General Notes:
+If there is an issue with the importing of your data, try importing this sample .bib file to understand how/why this file's format is accepted / to give you debugging ideas.
+
+Usually django's automated errors are helpful / intuitive to understand; however, sometimes the errors will not make sense. I have found stack overflow to be extremely helpful in addressing django errors verbatim. 
+
+It is never a bad idea to read through the official Django documentation, and to seek out Django tutorials. Although having django experience/knowledge is not required to use Traitable, it is very helpful if you're interested in the development side of things/if you encounter errors not addressed in this repo.

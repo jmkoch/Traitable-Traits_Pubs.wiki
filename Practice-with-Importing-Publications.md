@@ -1,6 +1,6 @@
 # Sample Publication Data (.bib format)
 Navigate to traitable_Traits_Pubs/input_data within this repository. 
-The file 'publications_example.bib' contains sample publication data to practice importing through Traitable.
+The file 'publications_example.bib' contains sample publication data to practice importing through Traitable. This file also serves as a general guideline for the appropriate Publication Data format. 
 
 ## Instructions for importing data
 After setting up Traitable and running the server (directions for that [here](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Setting-up-Traitable)), navigate to the 'Publications' section, and click on the bolded sublink 'Publications'.

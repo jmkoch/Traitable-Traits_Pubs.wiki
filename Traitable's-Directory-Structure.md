@@ -1,4 +1,7 @@
-**Directory structure of Traitable ('traitable_Traits_Pubs')** 
+# Directory structure of Traitable
+
+**Note:** If you want a more detailed description of these files, see [this link](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Tips-for-Developing-Traitable)
+
 ```python
 traitable_Traits_Pubs
     -db.sqlite3  # database file
@@ -27,5 +30,5 @@ traitable_Traits_Pubs
         -__init__.py  # automatically-created by django; won't need to edit
     -publications  # app containing code for publications 
         -
-    
+    ADD MORE HERE
 ```

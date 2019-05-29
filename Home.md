@@ -1,4 +1,4 @@
-Welcome to the Traitable-Traits_Pubs wiki!
+# Welcome to the Traitable-Traits_Pubs wiki!
 
 Traitable-Traits_Pubs is an up-to-date, working version of **Traitable** with two separate apps: one for Trait/Taxonomic data, and one for Publication data.
 

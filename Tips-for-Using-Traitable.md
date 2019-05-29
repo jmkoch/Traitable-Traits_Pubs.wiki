@@ -13,4 +13,6 @@ You likely won't use the first section at all. Within the Publications section, 
 
 If you want to add a publication type or list, you can do so with the 'Types' and 'Lists' buttons; however, it is unlikely you will need to do this. For more info on how to upload publication data, see [this link](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Practice-with-Importing-Publications)
 
-Within the Traits section, the 'Traits' sublink will direct you to a page where you can add and view data on plant traits, that link to individual publications within the Publications page. For more specific info on how to upload trait data, see [this link](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Practice-with-Importing-Traits)
+Within the Traits section, the 'Traits' sublink will direct you to a page where you can add and view data on plant traits, that link to individual publications within the Publications page. For more specific info on how to upload trait data, see [this link](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Practice-with-Importing-Traits).
+
+For a general outline of the Traitable directory structure, see [this link](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Traitable's-Directory-Structure).

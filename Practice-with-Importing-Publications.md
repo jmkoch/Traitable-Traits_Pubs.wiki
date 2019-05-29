@@ -19,6 +19,6 @@ From this page, you can navigate back to the Homepage, back to the Publications 
 ### General Notes:
 If there is an issue with the importing of your data, try importing this sample .bib file to understand how/why this file's format is accepted / to give you debugging ideas.
 
-Usually django's automated errors are helpful / intuitive to understand; however, sometimes the errors will not make sense. I have found stack overflow to be extremely helpful in addressing django errors verbatim. 
+Usually django's automated errors are helpful / intuitive to understand; however, sometimes the errors will not make sense. Sometimes the error will be as simply stated as 'Error with your import' - this could be due to a number of reasons (one of your publications is missing either the title/author/year; an unrecognized character; a misplaced {; etc.). After going through your file to ensure it looks right / looks comparable to the sample .bib file, if you are still encountering confusing errors, I have found stack overflow to be extremely helpful in addressing django errors. 
 
 It is never a bad idea to read through the official Django documentation, and to seek out Django tutorials. Although having django experience/knowledge is not required to use Traitable, it is very helpful if you're interested in the development side of things/if you encounter errors not addressed in this repo.

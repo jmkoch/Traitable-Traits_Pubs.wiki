@@ -1,4 +1,4 @@
-The following instructions are paraphrased from [this website](https://conda.io/docs/user-guide/tasks/manage-environments.html).
+**Note:** The following instructions are paraphrased from [this website](https://conda.io/docs/user-guide/tasks/manage-environments.html).
 
 Please read through this entire doc before setting up your virtual environment.
 # Setting it up

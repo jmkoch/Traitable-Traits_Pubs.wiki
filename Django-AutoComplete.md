@@ -1,4 +1,4 @@
-**Basic Info**
+# Basic Info
 
 In Traitable, autocomplete functionality works for the citekey field within the Traits app, making it easier for users to link trait records to their associated publication records (within the 'publications' app). 
 

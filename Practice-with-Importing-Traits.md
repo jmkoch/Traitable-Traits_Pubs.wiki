@@ -9,7 +9,7 @@ After setting up Traitable and running the server (directions for that [here](ht
 This will direct you to a page where you can add data. You have two options for how to add data: 
 1) the **Import** button allows you to attach a .csv file from your local machine to be uploaded. 
 
-2) the **Add Trait +** button allows you to manually enter in trait data in a line-by-line manner. 
+2) the **Add Trait+** button allows you to manually enter in trait data in a line-by-line manner. 
 
 Click the **Import** button, and attach the **traits_example.csv** file. Then select 'csv' from the Format dropdown menu, and click **Submit**. 
 

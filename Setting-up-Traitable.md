@@ -1,4 +1,4 @@
-**Instructions for setting up Traitable**
+# Instructions for setting up Traitable
 
 First, follow [these instructions](https://github.com/jmkoch/Traitable-Traits_Pubs/wiki/Conda-Virtual-Environments) to set up a conda virtual environment (alternately, you can use whatever virtual environment you prefer and install django within it).
 

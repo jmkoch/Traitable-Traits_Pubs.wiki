@@ -1,4 +1,4 @@
-**General info/resources for django-import-export**
+# General info/resources for django-import-export
 
 This module adds functionality to the admin interface to allow users to upload .csv files of trait data, and .bib files of publication data, to avoid having to manually enter data line-by-line (though that is still an available option). 
 
@@ -6,7 +6,7 @@ django-import-export is already implemented within Traitable. If you want to inc
 
 Additionally, [this tutorial](https://simpleisbetterthancomplex.com/packages/2016/08/11/django-import-export.html) is helpful and concise in getting django-import-export set up. 
 
-**Brief Overview of set-up steps**
+## Brief Overview of set-up steps
 
 After installing django-import-export (specific guidelines [here](https://django-import-export.readthedocs.io/en/latest/installation.html)), you'll need to do the following:
 

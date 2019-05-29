@@ -15,8 +15,13 @@
 Each individual django app requires a specific set of files. The files I describe below exist within both Traits and Publications, albeit with specific variables/functions that are unique to the Traits and Publications apps, respectively. Feel free to dive into the actual source code to get a better understanding.
 
 **models.py** - this file contains all 
+
 **admin.py** - 
+
 **resources.py** - 
+
 **forms.py** - 
+
 **views.py** - 
+
 **urls.py** - 

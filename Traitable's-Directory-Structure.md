@@ -7,6 +7,8 @@ traitable_Traits_Pubs
     -db.sqlite3  # database file
     -requirements.txt  # file specifying django version
     -manage.py  # django-automated file; won't ever edit 
+    -README.md  # github repo's README file
+    -input_data  # directory housing sample input .csv and .bib files 
     -Traitable2   # subdir containing the project's settings
         -settings.py  # declares installed apps, allowed hosts, etc.
         -urls.py  _# specifies urls for Traitable_
@@ -29,6 +31,18 @@ traitable_Traits_Pubs
         -apps.py  # contains code to configurate the Traits app
         -__init__.py  # automatically-created by django; won't need to edit
     -publications  # app containing code for publications 
-        -
-    ADD MORE HERE
+        -views  # contains the views for publications
+        -__pycache__  # generated automatically by django; won't need to edit
+        -fixtures  # __
+        -static  # __
+        -templates  # directory containing __
+        -tests  # directory containing test code for publications
+        -urls.py  # file containing the project's urls
+        -utils.py  # file containing code to populate the publication database
+        -admin  # directory containing all admin code for publications
+        -models  # directory containing all of publications' models
+        -migrations   # directory __
+        -templatetags  # directory __
+        -admin_views  # directory containing all of publications' admin views
+    
 ```

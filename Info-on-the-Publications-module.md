@@ -12,6 +12,17 @@ If you are interested in setting up/building Traitable from scratch, however, yo
 
 First, follow the install instructions in the [README](https://github.com/lucastheis/django-publications) to set up django-publications.
 
-Next, due to compatibility issues from when django-publications was created, you will need to make minor changes to some source code, as follows:
+Next, due to compatibility issues from when django-publications was created, you will need to make some minor changes to the source code, as follows.
 
-### ADD MORE HERE
+1) Start by making your migrations (```$ python manage.py makemigrations```)
+
+2) You should notice this error: 'ModuleNotFoundError: No module named 'django.core.urlresolvers''
+
+Navigate to publications/models/orderedmodel.py (within the django publications repo directory you installed).
+
+Then, remove line 30 (from django.core.urlresolvers import reverse) and replace it with the following line:
+
+```from django.urls import reverse```
+ 
+
+

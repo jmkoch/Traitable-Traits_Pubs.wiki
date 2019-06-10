@@ -20,9 +20,17 @@ Next, due to compatibility issues from when django-publications was created, you
 
 Navigate to publications/models/orderedmodel.py (within the django publications repo directory you installed).
 
-Then, remove line 30 (```from django.core.urlresolvers import reverse```) and replace it with the following line:
+Then, remove line 30:
+
+```from django.core.urlresolvers import reverse```
+
+and replace it with the following line:
 
 ```from django.urls import reverse```
+
+3) Rerun ```$ python manage.py makemigrations```
+
+Now you should notice this error: 
  
 
 
